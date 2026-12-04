@@ -2,7 +2,7 @@
 
 ### Repository Structure
 ```text
-├── <NOTEBOOK_NAME>.ipynb      # Main stochastic EV fleet & grid flexibility model
+├── V05_4_ev_fleet_sim.ipynb      # Main stochastic EV fleet & grid flexibility model
 ├── requirements.txt           # Python dependencies for local execution
 ├── data/
 │   ├── ev_types.csv           # Shared EV type library (battery, efficiency, charger specs)
@@ -12,9 +12,9 @@
 
 ### Option 1: Run in Google Colab (Recommended)
 1. **Copy the project files to your Google Drive:**
-   * Download this repository (or clone it) and upload the entire folder into your Google Drive (`My Drive/<YOUR-REPO>`), making sure `data/` and `<NOTEBOOK_NAME>.ipynb` sit in the same folder.
+   * Download this repository (or clone it) and upload the entire folder into your Google Drive (`My Drive/<YOUR-REPO>`), making sure `data/` and `V05_4_ev_fleet_sim.ipynb` sit in the same folder.
 2. **Open the notebook in Colab:**
-   * Right-click `<NOTEBOOK_NAME>.ipynb` in Google Drive and select **Open with → Google Colaboratory** (or click the **Open in Colab** badge at the top of the notebook).
+   * Right-click `V05_4_ev_fleet_sim.ipynb` in Google Drive and select **Open with → Google Colaboratory** (or click the **Open in Colab** badge at the top of the notebook).
 3. **Verify the working directory:**
    * In the first code cell (**SETUP**), confirm that `PROJECT_DIR` matches the path to your folder in Google Drive (e.g., `"/content/drive/MyDrive/<YOUR-REPO>"`).
 4. **Configure and run:**
