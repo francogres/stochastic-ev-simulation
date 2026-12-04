@@ -1,0 +1,32 @@
+﻿"New motor vehicle registrations, quarterly, by geographic level 1"
+"Frequency: Quarterly"
+"Table: 20-10-0025-01"
+"Release date: 2026-09-08"
+"Geography: Canada, Province or territory, Census subdivision, Census metropolitan area, Census agglomeration, Census metropolitan area part, Census agglomeration part"
+""
+""
+
+"Geography","Ontario",,,,,,,,,,,,,,,,,,,
+"Vehicle type","Total, vehicle type 2",,,,"Passenger cars",,,,"Pickup trucks 3",,,,"Multi-purpose vehicles 4",,,,"Vans 5",,,
+"Statistics","Number of vehicles",,,,"Number of vehicles",,,,"Number of vehicles",,,,"Number of vehicles",,,,"Number of vehicles",,,
+"Fuel type","Q1 2025","Q2 2025","Q3 2025","Q4 2025","Q1 2025","Q2 2025","Q3 2025","Q4 2025","Q1 2025","Q2 2025","Q3 2025","Q4 2025","Q1 2025","Q2 2025","Q3 2025","Q4 2025","Q1 2025","Q2 2025","Q3 2025","Q4 2025"
+,"Units",,,,,,,,,,,,,,,,,,,
+"All zero-emission vehicles","12,006","11,694","11,890","11,619","1,525","1,801","2,019","1,447","1,188","1,082","808","626","9,052","8,565","8,647","9,143","241","246","416","403"
+"Battery electric","8,450","7,530","7,426","7,845","1,121","1,093","1,158","718","1,188","1,082","808","626","5,991","5,176","5,108","6,164","150","179","352","337"
+"Plug-in hybrid electric","3,556","4,164","4,464","3,774","404","708","861","729","0","0","0","0","3,061","3,389","3,539","2,979","91","67","64","66"
+"Hybrid electric","25,751","28,544","25,979","21,545","5,328","6,562","6,505","4,473","2,310","3,051","2,901","2,172","16,822","16,937","14,585","13,228","1,291","1,994","1,988","1,672"
+
+
+
+
+Footnotes:
+1,"To ensure confidentiality, a process known as Random Tabular Adjustment (RTA) was used. This changes estimates by a random amount and adds a degree of uncertainty to the accuracy of the estimate to prevent the disclosure of individual values. As a result, estimates that could disclose an individual's response are not released. (Note that if the adjusted estimates are part of a table with totals or sub-totals, the related total and sub-total estimates will also be adjusted.)"
+2,"Total vehicle type excludes buses, trailers, recreational vehicles, motorcycles, snowmobiles, golf carts, etcetera."
+3,"Pickup trucks correspond to gross vehicle weight rate (GVWR) ranging from 0-14000lb (for example, classes 1, 2, and 3)."
+4,"Multi-purpose vehicles include sports utility vehicles (SUVs) and Crossovers."
+5,"Vans include all minivans and cargo vans."
+
+
+
+"How to cite: Statistics Canada. Table 20-10-0025-01  New motor vehicle registrations, quarterly, by geographic level"
+https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010002501
