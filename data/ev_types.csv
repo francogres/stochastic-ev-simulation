@@ -1,0 +1,5 @@
+ev_type,duty_class,battery_kwh,kwh_per_km,charger_kw,v2g_kw,charge_efficiency,source
+passenger_car,light,60,0.192,6.6,6.6,0.9,"Team EV_Types report: 2025 Nissan LEAF SV PLUS (Nissan Canada; CAA). v2g_kw = charger_kw (C9, pending team confirmation)"
+passenger_suv,light,85,0.194,11.5,11.5,0.9,"Team EV_Types report: 2025 Chevrolet Equinox EV (CAA-Quebec; The Car Guide). v2g_kw = charger_kw (C9, pending)"
+delivery_van,medium,89,0.35,19.2,19.2,0.9,"Team EV_Types report: 2025 Ford E-Transit (Ford specs); kWh/km is a provisional assumption. v2g_kw = charger_kw (C9, pending)"
+transit_bus,heavy,440,1.62,150.0,150.0,0.9,"Team EV_Types report: New Flyer Xcelsior CHARGE NG; kWh/km from Perugu et al. (2023). v2g_kw = charger_kw (C9, pending)"
