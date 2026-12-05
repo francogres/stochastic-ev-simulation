@@ -1,0 +1,10 @@
+parameter,value,unit,source,source_url,notes
+load_zone,LADWP,,CAISO / EnergyOnline actual load by balancing area,https://www.energyonline.com/Data/GenericData.aspx?DataId=18,Zone in LAWDP_CAISO_Actual_Load.csv used as the baseline load
+weather_station,KLAX,,"NOAA National Weather Service, Los Angeles/Oxnard office",https://www.weather.gov/lox/observations_historical,Los Angeles International Airport; one station for the whole area
+county,Los Angeles,,California Energy Commission ZEV and infrastructure statistics,https://www.energy.ca.gov/files/zev-and-infrastructure-stats-data,County name used to filter the CEC vehicle population files
+vehicle_data_year,2025,year,California Energy Commission ZEV and infrastructure statistics,https://www.energy.ca.gov/files/zev-and-infrastructure-stats-data,"Light-duty data as of December 31, 2025"
+ladwp_population_served,4000000,people,"LADWP, Facts and Figures",https://ladwp.com/who-we-are/power-system/facts-figures,'Over 4 million residents'
+la_county_population,9694934,people,"U.S. Census Bureau QuickFacts, Los Angeles County, July 1, 2025 estimate (V2025)",https://www.census.gov/quickfacts/LosAngelesCountyCalifornia,
+ev_share_in_load_area,0.413,fraction,ladwp_population_served / la_county_population,,Share of county BEVs assumed to be in the LADWP area (population share); set to 1 to keep county totals
+tou_periods,"High peak 13-17, low peak 10-13 and 17-20 on weekdays; base all other hours and weekends",,LADWP Schedule R-1B (Time-of-Use Residential),https://www.ladwp.com/account/customer-service/electric-rates/residential-rates,"Same hours all year; mapped to on-peak, mid-peak and off-peak"
+participation_rates,same as Toronto,,data/toronto_v03/participation.csv (team scenario rates),,"V03: LA uses the Toronto per-type rates (cars and SUVs 25% / 10%, vans 50% / 15%, buses 100% / 10%) so the two cities are compared at the same participation; not checked against LADWP programs"
