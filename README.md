@@ -1,32 +1,43 @@
-## Getting Started
+# Stochastic Electric Vehicle Fleet Simulation (`V05_4_ev_fleet_sim`)
 
-### Repository Structure
-```text
-├── V05_4_ev_fleet_sim.ipynb      # Main stochastic EV fleet & grid flexibility model
-├── requirements.txt           # Python dependencies for local execution
-├── data/
-│   ├── ev_types.csv           # Shared EV type library (battery, efficiency, charger specs)
-│   └── toronto_v03/           # Worked example inputs (counts, weather, load, TOU, calibration)
-└── outputs/                   # Generated CSV outputs and figures
-```
+An open, jurisdiction-independent stochastic simulation model that estimates hourly electric vehicle (EV) charging demand and evaluates grid peak-shaving flexibility from **managed charging (V1G)** and **vehicle-to-grid (V2G)** across a full calendar year (8,760 hours, or 8,784 hours in a leap year).
 
-### Option 1: Run in Google Colab (Recommended)
-1. **Copy the project files to your Google Drive:**
-   * Download this repository (or clone it) and upload the entire folder into your Google Drive (`My Drive/<YOUR-REPO>`), making sure `data/` and `V05_4_ev_fleet_sim.ipynb` sit in the same folder.
-2. **Open the notebook in Colab:**
-   * Right-click `V05_4_ev_fleet_sim.ipynb` in Google Drive and select **Open with → Google Colaboratory** (or click the **Open in Colab** badge at the top of the notebook).
-3. **Verify the working directory:**
-   * In the first code cell (**SETUP**), confirm that `PROJECT_DIR` matches the path to your folder in Google Drive (e.g., `"/content/drive/MyDrive/<YOUR-REPO>"`).
-4. **Configure and run:**
-   * Review the **Model settings** cell (Toronto 2025 is pre-configured as the worked example) and select **Runtime → Run all**.
+Developed for **ESC470: Energy Systems Capstone Design** in collaboration with **Posterity Group**.
 
-*(Alternative Colab workflow without Google Drive: open the notebook directly from GitHub in Colab, comment out the `drive.mount` lines in Cell 1, and run `!git clone https://github.com/<YOUR-USERNAME>/<YOUR-REPO>.git && %cd <YOUR-REPO>` before running the remaining cells.)*
+---
 
-### Option 2: Run Locally (Jupyter / VS Code)
-1. Clone the repository and install dependencies (Python 3.9+ required):
+## Repository Contents
+
+* **`V05_4_ev_fleet_sim.ipynb`** — Main 10-step stochastic simulation notebook (input validation, hourly Markov state & SOC simulation, V1G/V2G dispatchability, peak-demand reduction, and Monte Carlo reliability analysis).
+* **`toronto_data_prep_V03.ipynb`** — Worked example data-preparation notebook converting raw Toronto 2025 public files into standardized inputs in `data/toronto_v03/`.
+* **`los_angeles_data_prep_V03.ipynb`** — Worked example data-preparation notebook converting raw Los Angeles (LADWP) 2025 public files into standardized inputs in `data/los_angeles_v03/`.
+* **`ESC470_Comparative_Whitepaper_Toronto_LA.pdf`** — Comparative technical white paper analyzing EV grid impacts, V1G/V2G flexibility, and reliability across Toronto and Los Angeles.
+* **`USER_MANUAL.md`** — Comprehensive user manual covering setup, configuration parameters, input/output file schemas, execution workflows, and adapting the model to new jurisdictions.
+* **`Requirements.txt`** — Python package dependencies (`numpy`, `pandas`, `matplotlib`, `holidays`).
+* **`data/`** — Shared EV specification library (`ev_types.csv`), two pre-processed example jurisdictions (`data/toronto_v03/` and `data/los_angeles_v03/`), and raw/calibration source datasets (`data/raw/` and `data/calibration/`).
+* **`outputs/`** — Default output directory (initialized with `.gitkeep`) where running the simulation saves CSV result tables.
+
+---
+
+## Quickstart: Switching Between Toronto and Los Angeles Examples
+
+No regional constants are hardcoded in `V05_4_ev_fleet_sim.ipynb`. Both **Toronto** (`data/toronto_v03/`) and **Los Angeles** (`data/los_angeles_v03/`) are included as ready-to-run worked examples.
+
+1. **Install dependencies** (local Python 3.10+, or open directly in Google Colab):
    ```bash
-   git clone [https://github.com/](https://github.com/)<YOUR-USERNAME>/<YOUR-REPO>.git
-   cd <YOUR-REPO>
-   pip install -r requirements.txt
+   pip install -r Requirements.txt
    ```
-2. Launch Jupyter from the repository root (`jupyter notebook` or open in VS Code) and run all cells from top to bottom. Cell 1 automatically detects a local environment and uses the repository root as the working folder.
+2. **Open `V05_4_ev_fleet_sim.ipynb`** and locate the **Settings (`config`)** cell near the top of the notebook.
+3. **Set the jurisdiction-specific parameters** for either worked example:
+
+   | Setting Key | Toronto Example (`toronto_v03`) | Los Angeles Example (`los_angeles_v03`) |
+   | :--- | :--- | :--- |
+   | `data_folder` | `"data/toronto_v03"` | `"data/los_angeles_v03"` |
+   | `output_folder` | `"outputs/V05.4_Toronto_output"` | `"outputs/V05.4_LA_output"` |
+   | `timezone` | `"America/Toronto"` | `"America/Los_Angeles"` |
+   | `holiday_country` | `"CA"` | `"US"` |
+   | `holiday_region` | `"ON"` | `"CA"` |
+
+4. **Run the notebook** (**Runtime $\rightarrow$ Run all** in Colab, or **Run $\rightarrow$ Run All Cells** in Jupyter). Results are exported automatically to `output_folder`.
+
+> **Important Note on New Jurisdictions:** Toronto (`data/toronto_v03/`) and Los Angeles (`data/los_angeles_v03/`)—along with their respective `*_data_prep_V03.ipynb` notebooks—are provided as **worked examples**. Because public weather, utility load, and EV registration datasets vary in format across utilities and agencies, running the simulation on a **new jurisdiction** will likely require creating or adapting a dedicated data-preparation script to convert your local raw files into the standardized CSV schemas documented in [`USER_MANUAL.md`](USER_MANUAL.md).
