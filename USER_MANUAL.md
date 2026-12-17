@@ -10,6 +10,8 @@ Key capabilities:
 * **Monte Carlo Uncertainty & Reliability:** Runs repeated simulated years with distinct random seeds to report P10, P50 (median), P90, and mean profiles, 90%-reliable peak-window capacity, and the minimum participating fleet size needed to meet a target MW threshold.
 * **Jurisdiction-Independent Core Model:** No regional constants are hardcoded in `V05_4_ev_fleet_sim.ipynb`. Two complete worked examples—**Toronto** (`data/toronto_v03/`) and **Los Angeles** (`data/los_angeles_v03/`)—are included with both raw data-preparation notebooks and pre-processed model inputs.
 
+For the complete design rationale, literature background, validation analysis, and cross-city findings, see `ESC470_Final_Report.pdf` and `ESC470_Comparative_Whitepaper_Toronto_LA.pdf` in the repository root.
+
 ---
 
 ## 2. Repository Structure
@@ -19,6 +21,7 @@ Key capabilities:
 ├── toronto_data_prep_V03.ipynb                     # Example data prep: raw Toronto data -> data/toronto_v03/
 ├── los_angeles_data_prep_V03.ipynb                 # Example data prep: raw LA data -> data/los_angeles_v03/
 ├── ESC470_Comparative_Whitepaper_Toronto_LA.pdf    # Comparative white paper (Toronto vs. Los Angeles)
+├── ESC470_Final_Report.pdf                         # Complete capstone report (methodology, validation, results)
 ├── USER_MANUAL.md                                  # Detailed user guide (this document)
 ├── README.md                                       # Project summary and quickstart
 ├── Requirements.txt                                # Python package dependencies
