@@ -12,6 +12,7 @@ Developed for **ESC470: Energy Systems Capstone Design** in collaboration with *
 * **`toronto_data_prep_V03.ipynb`** — Worked example data-preparation notebook converting raw Toronto 2025 public files into standardized inputs in `data/toronto_v03/`.
 * **`los_angeles_data_prep_V03.ipynb`** — Worked example data-preparation notebook converting raw Los Angeles (LADWP) 2025 public files into standardized inputs in `data/los_angeles_v03/`.
 * **`ESC470_Comparative_Whitepaper_Toronto_LA.pdf`** — Comparative technical white paper analyzing EV grid impacts, V1G/V2G flexibility, and reliability across Toronto and Los Angeles.
+* **`ESC470_Final_Report.pdf`** — Complete ESC470 capstone design report detailing the simulation methodology, validation, and results.
 * **`USER_MANUAL.md`** — Comprehensive user manual covering setup, configuration parameters, input/output file schemas, execution workflows, and adapting the model to new jurisdictions.
 * **`Requirements.txt`** — Python package dependencies (`numpy`, `pandas`, `matplotlib`, `holidays`).
 * **`data/`** — Shared EV specification library (`ev_types.csv`), two pre-processed example jurisdictions (`data/toronto_v03/` and `data/los_angeles_v03/`), and raw/calibration source datasets (`data/raw/` and `data/calibration/`).
